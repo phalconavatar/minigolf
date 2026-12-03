@@ -26,6 +26,10 @@ python -m http.server 8000
 
 then visit http://localhost:8000.
 
+## Updating the live site
+
+GitHub Pages lets browsers cache files for about 10 minutes. When you change any CSS or JS file, bump the `?v=` number on every `<link>` and `<script>` in `index.html` so players never get a new page with an old stylesheet.
+
 ## Project layout
 
 | File | What it does |
