@@ -2,6 +2,10 @@
 
 A top-down mini golf game with randomly generated 9-hole courses. Plain HTML, CSS and JavaScript: no build step, ready for GitHub Pages.
 
+**Play it:** https://phalconavatar.github.io/minigolf/
+
+<img src="qr.png" alt="QR code for the game" width="200">
+
 ## How to play
 
 - **Drag back from anywhere and let go** to putt. The farther you pull, the harder the hit.
