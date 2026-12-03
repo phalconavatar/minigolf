@@ -113,7 +113,9 @@
     $('hud-strokes').textContent = G.strokes;
     $('hud-total').textContent = fmtRel(totals().rel);
     $('btn-aim').classList.toggle('off', !settings.aimHelper);
-    $('btn-sound').textContent = settings.sound ? '🔊' : '🔇';
+    $('btn-sound').querySelector('.icon').textContent = settings.sound ? '🔊' : '🔇';
+    $('btn-sound').querySelector('.blabel').textContent = settings.sound ? 'Sound' : 'Muted';
+    $('btn-aim').querySelector('.blabel').textContent = settings.aimHelper ? 'Aim help' : 'Aim off';
   }
 
   let toastTimer = 0;
